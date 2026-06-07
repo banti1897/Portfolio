@@ -1,17 +1,20 @@
 *{
-    margin:0;
-    padding:0;
+   
     box-sizing:border-box;
     font-family: Arial, sans-serif;
 }
 
-.main-card{
-    background-color:#f4f4f4;
-    width: 100vw;
-    display:flex;
-    justify-content:center;
-    align-items:flex-start;
-    padding-top:30px;
+body {
+    /* Fixed background logic */
+    background-color: rgb(245, 243, 243);
+    background-attachment: fixed; 
+    
+    /* Layout logic */
+    display: flex;
+    justify-content: center; /* Equal margins left and right */
+    min-height: 100vh;
+    width: 100%; /* Use 100% instead of 100vw to prevent horizontal scroll */
+    overflow-x: hidden; /* Stops horizontal "moving" */
 }
 
 
@@ -28,6 +31,8 @@
     display:flex;
     justify-content:space-between;
     align-items:center;
+    margin: 10px;
+    width: 100%;
     
 }
 .left-section{
@@ -50,7 +55,7 @@
 
 .clghead{
     margin-top:10px;
-    color:gray;
+    color:rgb(77, 75, 75);;
     font-size:18px;
 }
 
@@ -67,6 +72,43 @@
     font-size:20px;
     line-height:1.8;
     color:#333;
+}
+.Personal-details{
+    width:100%;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.p2{
+    
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Display",
+        "SF Pro Text",
+        "Segoe UI",
+        sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.det{
+    color:rgb(77, 75, 75);
+    font-weight: normal;
+}
+.card2{
+    width:100%;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin: 10px;
+    width: 100%;
+    
 }
 
 /* Mobile Responsive */
